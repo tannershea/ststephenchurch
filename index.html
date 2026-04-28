@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>St. Stephen Church | A Vibrant Catholic Family in Trumbull, CT</title>
+  <meta name="description" content="St. Stephen Church is a vibrant, welcoming Roman Catholic parish at 6948 Main Street, Trumbull, CT. Join us for Mass, sacraments, faith formation, and ministry." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== TOP ANNOUNCEMENT BAR ===== -->
+  <div class="top-bar">
+    <div class="container top-bar__inner">
+      <a href="#bishops-appeal" class="top-bar__announce">
+        <span class="top-bar__pulse" aria-hidden="true"></span>
+        <span class="top-bar__live">Live</span>
+        <span class="top-bar__msg">
+          <strong>2026 Bishop's Appeal</strong>
+          <span class="top-bar__sep">·</span>
+          <span>64% to goal — every gift moves us forward</span>
+        </span>
+        <svg class="top-bar__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+
+      <div class="top-bar__actions">
+        <a href="tel:2032686217" class="top-bar__link" aria-label="Call us at (203) 268-6217">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>(203) 268-6217</span>
+        </a>
+        <span class="top-bar__divider" aria-hidden="true"></span>
+        <a href="#mass" class="top-bar__link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <span>Mass Times</span>
+        </a>
+        <a href="https://www.osvhub.com/ststephentc/funds" target="_blank" rel="noopener" class="top-bar__cta">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span>Give Online</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== STICKY NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#home" class="brand">
+        <div class="brand__mark">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <path d="M32 4 L32 60 M16 18 L48 18 M14 32 L50 32 M20 46 L44 46" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/>
+            <circle cx="32" cy="32" r="28" stroke="currentColor" stroke-width="2" fill="none" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="brand__text">
+          <span class="brand__title">St. Stephen Church</span>
+          <span class="brand__tag">Trumbull, Connecticut</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="primaryNav">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link">Home</a></li>
+
+          <li class="has-dropdown">
+            <button class="nav__link dropdown-toggle" aria-expanded="false">About <svg class="caret" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+            <ul class="dropdown">
+              <li><a href="#about">About Our Parish</a></li>
+              <li><a href="#staff">Clergy & Staff</a></li>
+              <li><a href="#anniversary">140th Anniversary</a></li>
+              <li><a href="#registration">Parish Registration</a></li>
+            </ul>
+          </li>
+
+          <li class="has-dropdown">
+            <button class="nav__link dropdown-toggle" aria-expanded="false">Worship <svg class="caret" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+            <ul class="dropdown">
+              <li><a href="#mass">Mass Schedule</a></li>
+              <li><a href="#sacraments">Sacraments</a></li>
+              <li><a href="#funeral">Funeral Resources</a></li>
+              <li><a href="#advent">Advent Resources</a></li>
+            </ul>
+          </li>
+
+          <li class="has-dropdown">
+            <button class="nav__link dropdown-toggle" aria-expanded="false">Ministries <svg class="caret" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+            <ul class="dropdown">
+              <li><a href="#ministries">All Ministries</a></li>
+              <li><a href="#music">Music Ministry</a></li>
+              <li><a href="#cyrenian">Cyrenian Solidarity</a></li>
+              <li><a href="#bereavement">Bereavement Ministry</a></li>
+              <li><a href="#women">Women of St. Stephen</a></li>
+              <li><a href="#youth">Youth Ministry</a></li>
+              <li><a href="#outreach">Outreach</a></li>
+            </ul>
+          </li>
+
+          <li><a href="#faith-formation" class="nav__link">Faith Formation</a></li>
+
+          <li class="has-dropdown">
+            <button class="nav__link dropdown-toggle" aria-expanded="false">Giving <svg class="caret" viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg></button>
+            <ul class="dropdown">
+              <li><a href="#giving">Online Giving</a></li>
+              <li><a href="#bishops-appeal">Bishop's Appeal</a></li>
+              <li><a href="#financial">Financial Information</a></li>
+            </ul>
+          </li>
+
+          <li><a href="#bulletin" class="nav__link">Bulletin</a></li>
+          <li><a href="#contact" class="nav__link nav__cta">Visit Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="container hero__content">
+      <div class="hero__text">
+        <span class="hero__eyebrow">Welcome to</span>
+        <h1 class="hero__title">St. Stephen Church</h1>
+        <p class="hero__subtitle">A vibrant, welcoming family of faith for today's Catholic — gathering in Word, Sacrament, and service in the heart of Trumbull, Connecticut.</p>
+        <div class="hero__ctas">
+          <a href="#mass" class="btn btn--primary">View Mass Times</a>
+          <a href="#registration" class="btn btn--ghost">Join Our Parish</a>
+          <a href="#giving" class="btn btn--text">Give Online →</a>
+        </div>
+        <div class="hero__quick">
+          <div class="quick-card">
+            <span class="quick-card__label">Sunday Mass</span>
+            <span class="quick-card__value">7:30 · 9:30 · 11:30 am</span>
+          </div>
+          <div class="quick-card">
+            <span class="quick-card__label">Saturday Vigil</span>
+            <span class="quick-card__value">5:15 pm</span>
+          </div>
+          <div class="quick-card">
+            <span class="quick-card__label">Daily Mass</span>
+            <span class="quick-card__value">Mon–Fri · 9:00 am</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__image">
+        <div class="hero__image-frame">
+          <img src="assets/church.png" alt="St. Stephen Church building, Trumbull, CT" />
+        </div>
+        <div class="hero__image-caption">
+          <span>Our home in Trumbull</span>
+          <strong>6948 Main Street</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section section--cream">
+    <div class="container grid-2">
+      <div class="section__intro">
+        <span class="eyebrow">About Our Parish</span>
+        <h2 class="section__title">A Roman Catholic Family in the Diocese of Bridgeport</h2>
+        <p class="lead">Welcome to St. Stephen Parish. We are a vibrant, welcoming community of faith for today's Catholic.</p>
+        <p>At St. Stephen, we are deeply committed to living out the message of Christ in our love and service to one another. We gather as community to be nourished in Word and Sacrament and strive to live out the Gospel message.</p>
+        <p>Whether you are a faithful member of our church, a newcomer to our parish family, or a simple visitor — know that you are most welcome here.</p>
+        <div class="cta-row">
+          <a href="#registration" class="btn btn--primary btn--small">Register as a Parishioner</a>
+          <a href="#staff" class="btn btn--outline btn--small">Meet Our Clergy</a>
+        </div>
+      </div>
+      <div class="section__visual">
+        <div class="stat-stack">
+          <div class="stat-card">
+            <span class="stat-card__number">140</span>
+            <span class="stat-card__label">Years of Faith<br><small>Est. 1885</small></span>
+          </div>
+          <div class="stat-card stat-card--alt">
+            <span class="stat-card__number">7</span>
+            <span class="stat-card__label">Weekly Masses</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__number">12+</span>
+            <span class="stat-card__label">Active Ministries</span>
+          </div>
+          <div class="stat-card stat-card--alt">
+            <span class="stat-card__number">All</span>
+            <span class="stat-card__label">Are Welcome</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MASS SCHEDULE ===== -->
+  <section id="mass" class="section section--dark">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow eyebrow--light">Worship With Us</span>
+        <h2 class="section__title section__title--light">Mass & Prayer Schedule</h2>
+        <p class="section__sub">Join us as we gather to worship throughout the week.</p>
+      </div>
+
+      <div class="mass-grid">
+        <article class="mass-card mass-card--feature" tabindex="0">
+          <div class="mass-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M5 8h14M7 12h10M9 16h6"/></svg>
+          </div>
+          <h3>Weekend Masses</h3>
+          <ul class="mass-list">
+            <li><span>Saturday Vigil</span><strong>5:15 pm</strong></li>
+            <li><span>Sunday</span><strong>7:30 am</strong></li>
+            <li><span>Sunday</span><strong>9:30 am</strong></li>
+            <li><span>Sunday</span><strong>11:30 am</strong></li>
+          </ul>
+        </article>
+
+        <article class="mass-card" tabindex="0">
+          <div class="mass-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <h3>Daily Mass</h3>
+          <p>Monday – Friday<br><strong>9:00 am</strong></p>
+          <p class="mass-card__note">The Rosary is recited at 8:30 am prior to Daily Mass.</p>
+        </article>
+
+        <article class="mass-card" tabindex="0">
+          <div class="mass-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h3>Reconciliation</h3>
+          <p>Friday <strong>8:15 – 8:45 am</strong></p>
+          <p>Saturday <strong>3:30 – 4:30 pm</strong></p>
+          <p class="mass-card__note">Or by appointment — please call the rectory.</p>
+        </article>
+
+        <article class="mass-card mass-card--gold" tabindex="0">
+          <div class="mass-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L9 9l-7 1 5 5-1 7 6-3 6 3-1-7 5-5-7-1z"/></svg>
+          </div>
+          <h3>Eucharistic Adoration</h3>
+          <p>St. Carlo Acutis Adoration Chapel</p>
+          <p>Fridays <strong>8:00 am – 8:00 pm</strong></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ANNOUNCEMENTS ===== -->
+  <section class="section section--cream">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Parish News</span>
+        <h2 class="section__title">What's Happening at St. Stephen</h2>
+      </div>
+
+      <div class="announce-grid">
+        <a href="https://ststephentc.org/wp-content/uploads/2026/03/2026-Easter-Message-from-Bishop-Frank.pdf" target="_blank" rel="noopener" class="announce-card announce-card--primary">
+          <span class="announce-card__tag">Special Message</span>
+          <h3>2026 Easter Message from Bishop Frank</h3>
+          <p>Read the Bishop's Easter message to our diocesan family.</p>
+          <span class="announce-card__cta">Read Message →</span>
+        </a>
+
+        <a href="https://www.osvhub.com/ststephentc/forms/online-registration-for-faith-formation-1-1-1-1-1" target="_blank" rel="noopener" class="announce-card">
+          <span class="announce-card__tag">Summer Camp</span>
+          <h3>Vacation Bible Camp</h3>
+          <p><em>Rainforest Adventure: Growing in God's Love!</em></p>
+          <span class="announce-card__cta">Register Now →</span>
+        </a>
+
+        <a href="https://www.dropbox.com/scl/fi/n75go4cjos9qwxrz0mrrc/March-Family-Parish-Challenge-Ask-Seek-Know-Grow.docx?rlkey=6yy9qdnie6i8sg6mkwpumaxei&dl=0" target="_blank" rel="noopener" class="announce-card">
+          <span class="announce-card__tag">Family Challenge</span>
+          <h3>Ask · Seek · Knock · Grow</h3>
+          <p>Take the Family Parish Challenge with downloadable resources.</p>
+          <span class="announce-card__cta">Get Resources →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SACRAMENTS ===== -->
+  <section id="sacraments" class="section">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">The Sacraments</span>
+        <h2 class="section__title">Encountering Christ in the Sacraments</h2>
+        <p class="section__sub">The seven sacraments are at the heart of our Catholic life. Below is information for each.</p>
+      </div>
+
+      <div class="sacraments-grid">
+        <article class="sacrament-card">
+          <div class="sacrament-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2c-3 5-8 8-8 14a8 8 0 0 0 16 0c0-6-5-9-8-14z"/></svg></div>
+          <h3>Baptism</h3>
+          <p>Pre-Baptism Class is necessary. Please call the rectory for information and to make an appointment.</p>
+        </article>
+
+        <article class="sacrament-card">
+          <div class="sacrament-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 0 1-9 8.5 8.5 8.5 0 0 1-7.6-4.7L3 21l1.7-5.4A8.38 8.38 0 0 1 3 11.5a8.5 8.5 0 0 1 17 0z"/></svg></div>
+          <h3>Penance / Reconciliation</h3>
+          <p>Saturday, 3:30 – 4:30 pm and Friday 8:15 – 8:45 am, or by appointment.</p>
+        </article>
+
+        <article class="sacrament-card">
+          <div class="sacrament-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="9" cy="11" r="3"/><circle cx="15" cy="11" r="3"/><path d="M5 21c0-3 2-5 5-5s5 2 5 5M9 21c0-3 2-5 5-5s5 2 5 5"/></svg></div>
+          <h3>Marriage</h3>
+          <p>Weddings should be arranged with a priest at least one year in advance. Please contact the rectory.</p>
+        </article>
+
+        <article class="sacrament-card">
+          <div class="sacrament-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+          <h3>Sacraments for the Sick</h3>
+          <p>Please call the rectory if someone is hospitalized or homebound and in need of sacraments.</p>
+        </article>
+
+        <article class="sacrament-card">
+          <div class="sacrament-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4z"/></svg></div>
+          <h3>First Reconciliation</h3>
+          <p>Candidates are prepared as a component of our overall Faith Formation program.</p>
+        </article>
+
+        <article class="sacrament-card">
+          <div class="sacrament-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="9"/></svg></div>
+          <h3>First Eucharist</h3>
+          <p>Candidates prepare for and receive this most Holy of Sacraments through Faith Formation.</p>
+        </article>
+
+        <article class="sacrament-card">
+          <div class="sacrament-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 3l7 18 7-18M5 3h14"/></svg></div>
+          <h3>Confirmation</h3>
+          <p>Candidates are prepared for and receive this Sacrament of Initiation as part of Faith Formation.</p>
+        </article>
+
+        <article class="sacrament-card sacrament-card--cta">
+          <h3>Ready to Begin?</h3>
+          <p>Contact the parish office for any sacrament inquiry.</p>
+          <a href="tel:2032686217" class="btn btn--primary btn--small">Call (203) 268-6217</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAITH FORMATION ===== -->
+  <section id="faith-formation" class="section section--accent">
+    <div class="container grid-2 grid-2--reverse">
+      <div class="section__intro">
+        <span class="eyebrow">Faith Formation & Youth</span>
+        <h2 class="section__title">Lifelong Faith Formation for the Whole Family</h2>
+        <p>Our Faith Formation program nurtures children, teens, and families to encounter Christ and grow in discipleship throughout every season of life.</p>
+        <div class="contact-mini">
+          <p><strong>Todd Kellogg</strong> · Parish Catechetical Leader</p>
+          <p><a href="tel:2032686860">(203) 268-6860</a> · <a href="mailto:FaithFormation@ststephentc.org">FaithFormation@ststephentc.org</a></p>
+        </div>
+        <div class="cta-row">
+          <a href="https://www.osvhub.com/ststephentc/forms/online-registration-for-faith-formation-1-1-1-1" target="_blank" rel="noopener" class="btn btn--primary btn--small">Register 2025–26</a>
+          <a href="https://www.dropbox.com/scl/fi/zzutu739kijq7vjpmm8pl/July-2025-Aug-2026-LFF.pdf?rlkey=ei21jqudwtzdlfnt7mai101d7&dl=0" target="_blank" rel="noopener" class="btn btn--outline btn--small">View Calendar</a>
+          <a href="https://www.dropbox.com/scl/fi/ahnuk1sls03hjjfyeaugs/LFF-Model-St-Stephen-2024-25.pdf?rlkey=yrzakuo1xp0bfmr40e468zhpm&dl=0" target="_blank" rel="noopener" class="btn btn--text btn--small">Learn About the LFF Model →</a>
+        </div>
+      </div>
+
+      <div id="youth" class="ff-card">
+        <div class="ff-card__badge">New!</div>
+        <h3>Youth Ministry — Grades 8–12</h3>
+        <p>We've launched a new Youth Ministry Group at St. Stephen for all 8th through 12th graders! This group is led by teens, with support from adults.</p>
+        <p>Each gathering offers a meaningful and fun mix of activities: <strong>service projects, prayerful reflection, time to talk and build community, food, and games</strong> like ping pong, foosball, darts, basketball, and indoor plush soccer!</p>
+        <ul class="ff-card__features">
+          <li><span>🤝</span> Service Projects</li>
+          <li><span>🙏</span> Prayer & Reflection</li>
+          <li><span>🍕</span> Food & Fellowship</li>
+          <li><span>🎮</span> Games & Sports</li>
+        </ul>
+        <p class="ff-card__note">For more info, contact Todd Kellogg at <a href="mailto:faithformation@ststephentc.org">faithformation@ststephentc.org</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MINISTRIES ===== -->
+  <section id="ministries" class="section">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Ministries & Societies</span>
+        <h2 class="section__title">Find Your Place to Serve</h2>
+        <p class="section__sub">Our ministries offer countless ways to grow in faith, build friendships, and serve others.</p>
+      </div>
+
+      <div class="ministry-grid">
+        <article id="music" class="ministry-card">
+          <div class="ministry-card__media ministry-card__media--music">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+          </div>
+          <div class="ministry-card__body">
+            <h3>Music Ministry</h3>
+            <p class="ministry-card__lead">Supporting the sung prayer of the assembly through choral pieces, an Adult Choir, Youth Choir, Saturday Ensemble, and six cantors.</p>
+            <p>Singers do not have to audition or read music — only a love of music, a desire to serve, and the ability to attend rehearsals and Masses.</p>
+            <ul class="ministry-card__list">
+              <li><strong>Adult Choir:</strong> Mondays, 8:00 pm (Sept–June)</li>
+              <li><strong>Youth Choir:</strong> 2nd–8th graders, 9:30 am Family Mass</li>
+              <li><strong>Saturday Ensemble & Cantors</strong></li>
+            </ul>
+            <p class="ministry-card__contact"><strong>Barb Upton</strong>, Director of Music Ministries<br><a href="tel:2032589103">(203) 258-9103</a> · <a href="mailto:barbupton@ststephentc.org">barbupton@ststephentc.org</a></p>
+          </div>
+        </article>
+
+        <article id="cyrenian" class="ministry-card">
+          <div class="ministry-card__media ministry-card__media--cyrenian">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M4 8l8-4 8 4M4 16l8 4 8-4"/></svg>
+          </div>
+          <div class="ministry-card__body">
+            <h3>The St. Stephen Cyrenian Solidarity</h3>
+            <p class="ministry-card__lead">Inspired by Simon of Cyrene who helped Christ carry His cross to Calvary, our Cyrenian Solidarity walks alongside parishioners during life's heaviest moments.</p>
+            <p>The ministry exists to be a living witness of Christ's compassion — offering steady prayer, faithful presence, and quiet acts of service to anyone in our parish family who is bearing a difficult cross.</p>
+            <ul class="ministry-card__list">
+              <li><strong>Prayer support</strong> for those who are sick, suffering, or grieving</li>
+              <li><strong>Visits</strong> to the homebound and hospitalized</li>
+              <li><strong>Practical help</strong> for parish families in times of need</li>
+              <li><strong>A listening, faithful presence</strong> in moments of crisis</li>
+            </ul>
+            <p class="ministry-card__contact">To request support or to join the ministry, please call the rectory at <a href="tel:2032686217"><strong>(203) 268-6217</strong></a>.</p>
+          </div>
+        </article>
+
+        <article id="bereavement" class="ministry-card">
+          <div class="ministry-card__media ministry-card__media--bereavement">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <div class="ministry-card__body">
+            <h3>Bereavement Ministry</h3>
+            <p>St. Stephen Church offers a Bereavement Group for anyone (members and non-members alike) suffering the loss of a loved one. It is a 10-week program with a journal provided, led by trained facilitators who have helped over 100 people of all ages.</p>
+            <ul class="ministry-card__list">
+              <li><strong>Spring session:</strong> begins mid-March</li>
+              <li><strong>Fall session:</strong> begins mid-September</li>
+              <li><strong>Sessions:</strong> Thursdays, 4:00 – 5:30 pm</li>
+            </ul>
+            <p class="ministry-card__contact">To register, please call the rectory at <a href="tel:2032686217"><strong>203-268-6217</strong></a>.</p>
+          </div>
+        </article>
+
+        <article id="women" class="ministry-card">
+          <div class="ministry-card__media ministry-card__media--women">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="7" r="4"/><path d="M12 11v10M8 17h8"/></svg>
+          </div>
+          <div class="ministry-card__body">
+            <h3>The Women of St. Stephen</h3>
+            <p class="ministry-card__lead">A family of women who care for one another, building a foundation of love and spiritual well-being in our parish family.</p>
+            <p>We provide opportunities for spiritual enrichment, outreach to those in need, and social events promoting friendship among all parishioners.</p>
+            <ul class="ministry-card__list">
+              <li>Monthly Parish Coffee Social</li>
+              <li>Bake Sales & Christmas Sock Tree (Merton House)</li>
+              <li>Annual Overnight Retreat & Lourdes Shrine trip</li>
+              <li>Chili Cook-Off & "Pasta with Pastor"</li>
+            </ul>
+            <p class="ministry-card__contact"><strong>Meetings:</strong> 2nd Tuesday of each month at noon. All women of the parish are welcome!</p>
+          </div>
+        </article>
+
+        <article class="ministry-card ministry-card--cta">
+          <div class="ministry-card--cta__text">
+            <span class="eyebrow">Many Ways to Serve</span>
+            <h3>Discover More Ministries</h3>
+            <p>From liturgical service and lectors to social outreach, hospitality, and beyond — there is a place for <em>everyone</em> at St. Stephen. Bring your gifts, your time, or simply a willing heart, and we'll help you find where you belong.</p>
+          </div>
+          <div class="ministry-card--cta__action">
+            <a href="#contact" class="btn btn--primary">Get Involved</a>
+            <a href="tel:2032686217" class="btn btn--outline">Call the Rectory</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OUTREACH ===== -->
+  <section id="outreach" class="section section--cream">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Service in Action</span>
+        <h2 class="section__title">Outreach</h2>
+        <p class="section__sub">Living out the Gospel through generosity and service to our neighbors near and far.</p>
+      </div>
+
+      <div class="outreach-grid">
+        <figure class="outreach-card">
+          <div class="outreach-card__img">
+            <img src="https://ststephentc.org/wp-content/uploads/2022/07/Ukraine-donations-rotated.jpg" alt="Fr. Henry and Deb Heim with donations for Ukraine" loading="lazy" />
+          </div>
+          <figcaption>
+            <h3>Donations for Ukraine</h3>
+            <p>Fr. Henry and Deb Heim with donations for Ukraine — a parish-wide response to the humanitarian crisis.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="outreach-card">
+          <div class="outreach-card__img">
+            <img src="https://ststephentc.org/wp-content/uploads/2022/07/Blessed-Sacrament-1-rotated.jpeg" alt="Deacon John delivers contributions to Blessed Sacrament Parish" loading="lazy" />
+          </div>
+          <figcaption>
+            <h3>Blessed Sacrament Parish</h3>
+            <p>Deacon John delivers contributions to Blessed Sacrament Parish — supporting our sister communities in need.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="outreach-card">
+          <div class="outreach-card__img">
+            <img src="https://ststephentc.org/wp-content/uploads/2022/08/Off-the-Streets-for-bulletin-and-website.jpg" alt="Off the Streets initiative" loading="lazy" />
+          </div>
+          <figcaption>
+            <h3>Off the Streets</h3>
+            <p>Partnering with the Off the Streets initiative to help neighbors transition from homelessness into stable housing.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 140TH ANNIVERSARY ===== -->
+  <section id="anniversary" class="section section--anniversary">
+    <div class="container grid-2">
+      <div class="section__intro">
+        <span class="eyebrow eyebrow--gold">1885 — 2025</span>
+        <h2 class="section__title section__title--light">Celebrating 140 Years of Faith</h2>
+        <p class="lead lead--light">For 140 years, St. Stephen Church has been a beacon of Catholic faith and community in Trumbull. Join us as we celebrate this remarkable milestone.</p>
+
+        <div class="anniversary-event">
+          <div class="anniversary-event__date">
+            <span class="anniversary-event__day">16</span>
+            <span class="anniversary-event__month">Nov</span>
+          </div>
+          <div>
+            <h3>140th Celebration Mass</h3>
+            <p>Sunday, November 16 · <strong>11:30 am</strong></p>
+            <p><em>Celebrant: Msgr. Robert Kinnally, Vicar General of the Diocese of Bridgeport</em></p>
+          </div>
+        </div>
+
+        <p class="lead--light">As part of the celebration, the Parish will publish a Parish History and Family Album booklet featuring our history, historical photos, priests who have served, and members of our committees and ministries.</p>
+
+        <div class="cta-row">
+          <a href="https://ststephentc.org/wp-content/uploads/2025/08/St-Stephen-Church-1985.pdf" target="_blank" rel="noopener" class="btn btn--gold btn--small">View 1985 Album</a>
+          <a href="https://ststephentc.org/wp-content/uploads/2025/08/StStephenAlbum2010.pdf" target="_blank" rel="noopener" class="btn btn--outline-light btn--small">View 2010 Album</a>
+        </div>
+      </div>
+
+      <div class="memory-card">
+        <h3>Share Your Memories</h3>
+        <p>Do you have photos or memories from your years at St. Stephen? As we mark our 140th anniversary, we're collecting stories and snapshots from parishioners past and present.</p>
+        <p>Send yours to <a href="mailto:parishcouncil@ststephentc.org">parishcouncil@ststephentc.org</a> or drop them off at the rectory office — we'd love to include them in our celebration!</p>
+        <a href="mailto:parishcouncil@ststephentc.org" class="btn btn--gold btn--small">Submit a Memory</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BISHOPS APPEAL & GIVING ===== -->
+  <section id="giving" class="section">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Stewardship</span>
+        <h2 class="section__title">Support Our Mission</h2>
+        <p class="section__sub">Your generosity sustains the spiritual life and outreach of our parish.</p>
+      </div>
+
+      <div class="giving-grid">
+        <div id="bishops-appeal" class="appeal-card">
+          <span class="appeal-card__tag">2026 Bishop's Appeal</span>
+          <h3>Joining hands across our diocese</h3>
+          <p>Your gift supports vital ministries and services across the Diocese of Bridgeport.</p>
+
+          <div class="progress">
+            <div class="progress__bar">
+              <div class="progress__fill" data-progress="64"></div>
+            </div>
+            <div class="progress__stats">
+              <div>
+                <strong>$43,299</strong>
+                <span>raised so far</span>
+              </div>
+              <div>
+                <strong>64%</strong>
+                <span>of goal</span>
+              </div>
+              <div>
+                <strong>136</strong>
+                <span>donors</span>
+              </div>
+              <div>
+                <strong>$67,900</strong>
+                <span>parish goal</span>
+              </div>
+            </div>
+            <p class="progress__note"><em>As of April 24, 2026</em></p>
+          </div>
+
+          <div class="cta-row">
+            <a href="https://www.osvhub.com/ststephentc/funds" target="_blank" rel="noopener" class="btn btn--gold btn--small">Donate to Appeal</a>
+            <a href="https://youtu.be/sgJHpsesFNA" target="_blank" rel="noopener" class="btn btn--outline-light btn--small">Watch Bishop's Welcome</a>
+            <a href="https://www.bridgeportdiocese.org/wp-content/uploads/2025/12/split-pdf-down-the-middle_FINAL-11-13-2025-remove-bleed-cropped.pdf" target="_blank" rel="noopener" class="btn btn--text btn--small">View Brochure →</a>
+          </div>
+        </div>
+
+        <div class="online-giving-card">
+          <div class="online-giving-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3>Online Giving — It's Easy!</h3>
+          <p>Make contributions to St. Stephen Offertory collections, Diocesan collections, gifts, bequests, and special intentions using your bank account or credit card.</p>
+          <ol class="steps">
+            <li>Visit <a href="https://www.osvhub.com/ststephentc/funds" target="_blank" rel="noopener">osvhub.com/ststephentc/funds</a></li>
+            <li>Select <strong>"Create Account"</strong> in the upper right</li>
+            <li>Enter your email and password</li>
+            <li>Click <strong>"Create New Account"</strong></li>
+            <li>Complete the form and click <strong>"Add a Gift"</strong></li>
+          </ol>
+          <p class="online-giving-card__note">Need help? Call OSV Customer Support at <strong>800-348-2886</strong>, Option 2, then press 1.</p>
+          <a href="https://www.osvhub.com/ststephentc/funds" target="_blank" rel="noopener" class="btn btn--primary">Give Online</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CLERGY & STAFF ===== -->
+  <section id="staff" class="section section--cream">
+    <div class="container">
+      <div class="section__head">
+        <span class="eyebrow">Our Parish Family</span>
+        <h2 class="section__title">Clergy & Staff</h2>
+      </div>
+
+      <div class="staff-grid">
+        <article class="staff-card staff-card--feature">
+          <div class="staff-card__avatar">BS</div>
+          <h3>Rev. Birendra Soreng</h3>
+          <span class="staff-card__role">Pastor</span>
+        </article>
+
+        <article class="staff-card">
+          <div class="staff-card__avatar">JD</div>
+          <h3>Deacon John DiTaranto</h3>
+          <span class="staff-card__role">Deacon</span>
+        </article>
+
+        <article class="staff-card">
+          <div class="staff-card__avatar">TB</div>
+          <h3>Deacon Tim Bolton</h3>
+          <span class="staff-card__role">Deacon</span>
+        </article>
+
+        <article class="staff-card">
+          <div class="staff-card__avatar">BU</div>
+          <h3>Barb Upton</h3>
+          <span class="staff-card__role">Director of Music Ministries · Finance Manager</span>
+          <p class="staff-card__contact">
+            <a href="tel:2032589103">(203) 258-9103</a><br>
+            <a href="mailto:barbupton@ststephentc.org">barbupton@ststephentc.org</a>
+          </p>
+        </article>
+
+        <article class="staff-card">
+          <div class="staff-card__avatar">TK</div>
+          <h3>Todd Kellogg</h3>
+          <span class="staff-card__role">Parish Catechetical Leader</span>
+          <p class="staff-card__contact">
+            <a href="tel:2032686860">(203) 268-6860</a><br>
+            <a href="mailto:FaithFormation@ststephentc.org">FaithFormation@ststephentc.org</a>
+          </p>
+        </article>
+
+        <article class="staff-card">
+          <div class="staff-card__avatar">HW</div>
+          <h3>Helen O'Neill-Webb</h3>
+          <span class="staff-card__role">Parish Office</span>
+        </article>
+
+        <article class="staff-card">
+          <div class="staff-card__avatar">NK</div>
+          <h3>Nina Keane</h3>
+          <span class="staff-card__role">Parish Office</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BULLETIN ===== -->
+  <section id="bulletin" class="section">
+    <div class="container">
+      <div class="bulletin-card">
+        <div>
+          <span class="eyebrow">Stay Connected</span>
+          <h2 class="section__title">Weekly Bulletin</h2>
+          <p>Stay current with parish news, events, Mass intentions, and reflections delivered each week.</p>
+        </div>
+        <a href="https://parishesonline.com/organization/st-stephen-church" target="_blank" rel="noopener" class="btn btn--gold">Read the Bulletin</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REGISTRATION ===== -->
+  <section id="registration" class="section section--accent">
+    <div class="container">
+      <div class="register-card">
+        <div>
+          <span class="eyebrow">Become Part of the Family</span>
+          <h2 class="section__title">Parish Registration</h2>
+          <p class="lead">Whether you're new to Trumbull or returning to the Catholic faith, we'd love to welcome you home.</p>
+          <p>Complete the fillable Parish Census PDF, save it to your device, and email or drop it off:</p>
+          <ul class="register-card__list">
+            <li>📧 Email: <a href="mailto:ststephen@ststephentc.org">ststephen@ststephentc.org</a></li>
+            <li>📬 Mail / Drop Off: 6948 Main Street, Trumbull, CT 06611</li>
+          </ul>
+        </div>
+        <a href="https://ststephentc.org/wp-content/uploads/2025/09/St-Stephen-Census-Form-.pdf" target="_blank" rel="noopener" class="btn btn--primary btn--large">Download Census Form</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FUNERAL & ADVENT ===== -->
+  <section id="funeral" class="section">
+    <div class="container">
+      <div class="resources-grid">
+        <article class="resource-card">
+          <h2 class="section__title">Funeral Resources</h2>
+          <p>The faith community of St. Stephen offers its prayers and condolences to your family in this time of sorrow.</p>
+          <p>In the face of death, the Church confidently proclaims that God has created each person for eternal life. The Funeral Mass proclaims this truth, uniting our prayers for the repose of the soul of the deceased and for the consolation of the bereaved.</p>
+          <h4>Words of Remembrance</h4>
+          <p>While eulogies have never been part of the Catholic liturgical tradition, words of remembrance allow the family to speak in loving remembrance. Remarks should:</p>
+          <ul>
+            <li>Speak about the life of the deceased in relation to their Catholic faith</li>
+            <li>Be simple and brief (about 3 – 5 minutes)</li>
+            <li>Be offered by only one family member or friend in the Church</li>
+          </ul>
+          <p><em>Other family or friends may speak at the Wake Service or at the cemetery.</em></p>
+          <a href="tel:2032686217" class="btn btn--outline btn--small">Contact the Rectory</a>
+        </article>
+
+        <article id="advent" class="resource-card resource-card--alt">
+          <h2 class="section__title">Advent & Liturgical Resources</h2>
+          <p>Throughout the liturgical seasons, we provide resources to help you and your family enter more deeply into prayer and reflection.</p>
+          <h4>Available Resources</h4>
+          <ul>
+            <li>Advent reflection guides for individuals and families</li>
+            <li>Lenten devotionals and prayer cards</li>
+            <li>Holy Week schedules and Triduum information</li>
+            <li>Special liturgical celebrations</li>
+          </ul>
+          <p>For current resources, please visit our parish bulletin or contact the parish office.</p>
+          <a href="https://parishesonline.com/organization/st-stephen-church" target="_blank" rel="noopener" class="btn btn--outline btn--small">View Bulletin</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINANCIAL ===== -->
+  <section id="financial" class="section section--cream">
+    <div class="container">
+      <div class="financial-card">
+        <span class="eyebrow">Transparency</span>
+        <h2 class="section__title">Financial Information & Accountability Sunday</h2>
+        <p>In accordance with Diocesan regulations, financial statements are made available for the parish each December on Accountability Sunday.</p>
+        <p>We are deeply grateful for your continued generosity and stewardship. Your support enables our worship, ministries, faith formation, outreach, and care of our facilities.</p>
+        <a href="#bulletin" class="btn btn--outline btn--small">View Latest Statement</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT / SAFETY ===== -->
+  <section id="contact" class="section section--dark">
+    <div class="container grid-2">
+      <div>
+        <span class="eyebrow eyebrow--light">Visit · Call · Connect</span>
+        <h2 class="section__title section__title--light">Get in Touch</h2>
+        <p class="lead lead--light">We can't wait to welcome you. Stop by, give us a call, or send us an email — we're here for you.</p>
+
+        <div class="contact-block">
+          <div class="contact-item">
+            <h4>Address</h4>
+            <p>6948 Main Street<br>Trumbull, CT 06611</p>
+            <a href="https://maps.google.com/?q=6948+Main+Street+Trumbull+CT+06611" target="_blank" rel="noopener" class="link-light">Get Directions →</a>
+          </div>
+          <div class="contact-item">
+            <h4>Phone</h4>
+            <p><a href="tel:2032686217" class="link-light">(203) 268-6217</a></p>
+          </div>
+          <div class="contact-item">
+            <h4>Email</h4>
+            <p><a href="mailto:StStephen@StStephenTC.org" class="link-light">StStephen@StStephenTC.org</a></p>
+          </div>
+          <div class="contact-item">
+            <h4>Office Hours</h4>
+            <p>Monday: 9:30 am – 12:30 pm<br>
+               Tuesday: 9:30 am – 4:00 pm<br>
+               Wed – Fri: 9:30 am – 12:30 pm</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="safety-card">
+        <h3>Safe Environments</h3>
+        <p>The Diocese of Bridgeport is committed to maintaining a safe environment for all. If you have an incident to report or want to learn more about Safe Environments, please use the link below.</p>
+        <a href="https://www.bridgeportdiocese.org/safeenvironments/" target="_blank" rel="noopener" class="btn btn--gold">Report or Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__col footer__brand">
+        <div class="brand brand--footer">
+          <div class="brand__mark">
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M32 4 L32 60 M16 18 L48 18 M14 32 L50 32 M20 46 L44 46" stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none"/>
+              <circle cx="32" cy="32" r="28" stroke="currentColor" stroke-width="2" fill="none" opacity="0.4"/>
+            </svg>
+          </div>
+          <div class="brand__text">
+            <span class="brand__title">St. Stephen Church</span>
+            <span class="brand__tag">Trumbull, Connecticut</span>
+          </div>
+        </div>
+        <p>A vibrant, welcoming family of faith for today's Catholic. Roman Catholic Parish in the Diocese of Bridgeport.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <ul>
+          <li><a href="#mass">Mass Schedule</a></li>
+          <li><a href="#sacraments">Sacraments</a></li>
+          <li><a href="#registration">Parish Registration</a></li>
+          <li><a href="#bulletin">Weekly Bulletin</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#staff">Clergy & Staff</a></li>
+          <li><a href="#ministries">Ministries</a></li>
+          <li><a href="#faith-formation">Faith Formation</a></li>
+          <li><a href="#youth">Youth Ministry</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#giving">Online Giving</a></li>
+          <li><a href="#bishops-appeal">Bishop's Appeal</a></li>
+          <li><a href="#financial">Financial Info</a></li>
+          <li><a href="#anniversary">140th Anniversary</a></li>
+          <li><a href="#funeral">Funeral Resources</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <p>6948 Main Street<br>Trumbull, CT 06611</p>
+        <p><a href="tel:2032686217">(203) 268-6217</a></p>
+        <p><a href="mailto:StStephen@StStephenTC.org">StStephen@StStephenTC.org</a></p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; <span id="year"></span> St. Stephen Church. All rights reserved.</p>
+        <p>A Roman Catholic Parish · Diocese of Bridgeport</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </a>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+    <button class="lightbox__btn lightbox__close" id="lightboxClose" aria-label="Close image viewer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <button class="lightbox__btn lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <button class="lightbox__btn lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next image">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img id="lightboxImage" src="" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <div class="lightbox__counter" id="lightboxCounter"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
